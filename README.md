@@ -13,3 +13,5 @@ Live marks estimator — enter your scores subject-wise and get real-time totals
 - Machine Learning (MAL) — 175 marks [Elective]
 
 Total: 850 marks
+
+It can be used for any Semester and subjects if modified correctly in Codebase.
